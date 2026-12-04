@@ -9,6 +9,9 @@ frontend:
     preBuild:
       commands:
         - npm ci
+        # The icon every project shares, fetched from where it is kept
+        # (twohands' PROJECTS.md § Shared rules) and served from here.
+        - for f in favicon.ico icon-192.png apple-touch-icon.png; do curl -fsS -o public/$f https://twohands.co/$f; done
     build:
       commands:
         - npm run build

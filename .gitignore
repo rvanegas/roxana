@@ -54,3 +54,8 @@ backup
 # as an embedded repository; settings.local.json is one person's permissions.
 .claude/worktrees/
 .claude/settings.local.json
+
+# The shared icon, fetched by the build from twohands.co (amplify.yml)
+/public/favicon.ico
+/public/icon-192.png
+/public/apple-touch-icon.png
